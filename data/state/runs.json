@@ -1,38 +1,38 @@
 {
  "trends": {
-  "at": "2026-11-30T08:34:44.785Z",
+  "at": "2026-12-01T02:22:59.203Z",
   "ok": true,
   "info": {
    "read": 10,
-   "today": 23
+   "today": 10
   }
  },
  "youtube": {
-  "at": "2026-11-29T07:38:20.030Z",
+  "at": "2026-12-01T02:24:38.143Z",
   "ok": true,
   "info": {
    "videos": 4954,
    "channels": 3000,
    "used": {
     "search": 36,
-    "units": 458
+    "units": 459
    },
    "failedSearches": 0
   }
  },
  "famous": {
-  "at": "2026-11-23T23:58:31.178Z",
+  "at": "2026-12-01T02:24:38.452Z",
   "ok": true,
   "info": {
-   "retrieved": "2026-11-23T23:58:30.078Z",
+   "retrieved": "2026-12-01T02:24:38.143Z",
    "source": "Wikipedia (CC BY-SA 4.0)"
   }
  },
  "learn": {
-  "at": "2026-11-23T23:58:40.189Z",
+  "at": "2026-12-01T02:24:47.337Z",
   "ok": true,
   "info": {
-   "updated": "2026-11-23T23:58:40.188Z",
+   "updated": "2026-12-01T02:24:47.336Z",
    "counts": {
     "h-plan": 4,
     "h-shoot": 4,
