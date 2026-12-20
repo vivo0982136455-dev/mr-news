@@ -1,21 +1,21 @@
 {
  "trends": {
-  "at": "2026-12-20T05:12:03.178Z",
+  "at": "2026-12-20T12:29:12.606Z",
   "ok": true,
   "info": {
    "read": 10,
-   "today": 28
+   "today": 38
   }
  },
  "youtube": {
-  "at": "2026-12-19T12:24:38.592Z",
+  "at": "2026-12-20T12:30:58.794Z",
   "ok": true,
   "info": {
    "videos": 5000,
    "channels": 3000,
    "used": {
     "search": 36,
-    "units": 459
+    "units": 466
    },
    "failedSearches": 0
   }
